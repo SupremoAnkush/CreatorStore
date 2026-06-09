@@ -9,7 +9,7 @@ public class CreatorStoreApplication {
 
     public static void main(String[] args) {
 
-        // Configuration of dotenv-java , ignore if any thing missing and load the content of .env file
+        // Configuration of dotenv-java , ignore if anything missing and load the content of .env file
         Dotenv dotenv = Dotenv.configure().ignoreIfMissing().load();
 
         dotenv.entries().forEach(entry -> System.setProperty(
